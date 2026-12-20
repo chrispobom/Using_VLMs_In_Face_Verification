@@ -6,6 +6,7 @@ Attached is a ZIP_File containing the log-files, metrics and scripts used in thi
 This project were ran using a Linux Environment with 140GB RAM and 20GiB NVIDIA GPU using 13.2 Cuda Toolkit.
 This first version of this product is downloadable, but the checkpoints, model-files and python environments used needs to be recreated manually in order to make use of the current version. 
 
+Here is the Zipped research project file: https://drive.google.com/drive/folders/1Opb-7yCbSu_0Y6vydAm6vMTEBuK4V4dL?usp=drive_link
 This version will be updated in January 2027 in order to run this project without manual changes.
 
 This is the contents of the README file from the zipped folder:
